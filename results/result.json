@@ -1,0 +1,17 @@
+{
+ "name": "sslb_videojigsaw",
+ "group": "SSL_B",
+ "stage": "S-train",
+ "verdict": "fail",
+ "reason": "no loss decrease",
+ "metric": "clip-probe test MSE (speed, yaw rate; std units)",
+ "value": 0.6123,
+ "chance": 0.6285,
+ "first10_loss": 3.41678,
+ "last10_loss": 3.40461,
+ "gpu_h": 0.011,
+ "gpu": "0",
+ "seed": 777,
+ "date": "2026-12-26 10:14",
+ "notes": "Video Jigsaw (Ahsan et al. 2019): 2 temporal x 3 spatial pieces shuffled with one of 30 fixed permutations (incl. identity), classify the permutation; 4000 steps x 32 clips; probe 1333 / 640 clips; seed 777"
+}
